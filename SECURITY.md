@@ -26,6 +26,7 @@
 - anoni.net 的網站，包括社群首頁、文件站、新聞導讀、檔案工作台、隱私推理遊戲、`anoni.net/api/` 的 Pulse API，以及對應的 .onion 網站與 IPFS 鏡像
 - 檔案工作台的遠端傳送用到的中繼伺服器
 - Vessel 的入口網站 `vessel.anoni.net` 與 VPN 節點
+- ESP32 工坊的網站 `anoni.net/esp32` 與它的 .onion 版本，以及發布在 `assets.anoni.net` 的韌體與更新通道
 - [社群自架服務](https://anoni.net/services/)頁面列出的各項服務，包括運作中的服務與部署設定
 
 範圍外：
@@ -68,6 +69,7 @@ In scope:
 - The anoni.net websites, including the community site, the docs, the news briefings, the File Workbench, the Privacy Mysteries, the Pulse API at `anoni.net/api/`, and their .onion sites and IPFS mirror
 - The relay server used by remote transfer in the File Workbench
 - The Vessel portal at `vessel.anoni.net` and its VPN nodes
+- The ESP32 Workshop site at `anoni.net/esp32` and its .onion copy, and the firmware and update channels published on `assets.anoni.net`
 - The services listed under [our self-hosted services](https://anoni.net/en/services/), both the running services and their deployment configuration
 
 Out of scope:
