@@ -6,13 +6,13 @@
 
 ## 網站與服務
 
-- [社群首頁 anoni.net](https://anoni.net/)：社群介紹、參與方式、專案與自架服務的目錄、活動與社群動態，也放寫給技術讀者的[技術文章](https://anoni.net/articles/)、[Tor 中繼節點觀測](https://anoni.net/projects/pulse/)與 [OONI 觀測涵蓋率](https://anoni.net/projects/asn-coverage/)
-- [文件 anoni.net/docs](https://anoni.net/docs/)：給剛開始接觸匿名網路與隱私的人，從概念、工具到各種處境的準備，讀完就能照著做，整站可以存進裝置離線閱讀
+- [社群首頁 anoni.net](https://anoni.net/)：社群介紹、參與方式、專案與自架服務的目錄、活動與社群動態，也放寫給技術讀者的[技術文章](https://anoni.net/articles/)、外部[報告與指引的中譯](https://anoni.net/library/)，以及 [Tor 中繼節點觀測](https://anoni.net/projects/pulse/)、[OONI 觀測涵蓋率](https://anoni.net/projects/asn-coverage/)與每季整理一次的[觀測季報](https://anoni.net/projects/reports/)
+- [文件 anoni.net/docs](https://anoni.net/docs/)：個人隱私手冊，從手機、帳號到上網紀錄，整理成可以照著做的步驟，也有各種處境的準備與緊急求救，整站可以存進裝置離線閱讀
 - [新聞導讀 anoni.net/news](https://anoni.net/news/)：從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞
-- [檔案工作台 anoni.net/gears](https://anoni.net/gears/)：在瀏覽器裡清除中繼資料、遮蔽個資、加密要交出去的檔案，也替收到的檔案整理查證線索，檔案預設不離開裝置
+- [檔案工作台 anoni.net/gears](https://anoni.net/gears/)：在瀏覽器裡清除中繼資料、遮蔽個資、把錄音轉成逐字稿、加密要交出去的檔案，也替收到的檔案整理查證線索，檔案預設不離開裝置
 - [隱私推理遊戲 anoni.net/mystery](https://anoni.net/mystery/)：每個案件是一份委託，從照片、信件、檔案與網站裡找出破綻，有正體中文、简体中文與英文版，也有不需要 JavaScript 的靜態版與可列印的 PDF
-- [Vessel vessel.anoni.net](https://vessel.anoni.net/)：社群為身邊的人架設的 VPN，在學校、旅館、出國這些常連不上 VPN 的地方也能放心上網。不需要 email，不用付費，目前封閉測試中，只透過社群成員邀請
-- [ESP32 工坊 anoni.net/esp32](https://anoni.net/esp32/)：用 ESP32-S3 開發板做的隱私工具。隨身偵測器找出一直跟著你的 AirTag、SmartTag 這類藍牙追蹤器，也能檢查旅館房間的攝影機與會議室裡還開著無線的裝置。用電腦的 Chrome 或 Edge 就能從網頁安裝韌體，裝好之後用手機操作
+- [Vessel vessel.anoni.net](https://vessel.anoni.net/)：社群為身邊的人架設的 VPN，在學校、旅館、出國這些常連不上 VPN 的地方也能放心上網。不需要 email，不用付費，目前以邀請碼分批開放
+- [ESP32 工坊 anoni.net/esp32](https://anoni.net/esp32/)：用 ESP32-S3 開發板做的隱私工具。隨身偵測器找出一直跟著你的 AirTag、SmartTag 這類藍牙追蹤器，也能檢查旅館房間的攝影機與會議室裡還開著無線的裝置。用電腦的 Chrome 或 Edge 就能從網頁安裝韌體，裝好之後用手機操作，網站與韌體都有正體中文、简体中文與英文版
 - 自架服務：[Send](https://send.anoni.net)（端對端加密的檔案分享）、[CryptPad](https://cryptpad.anoni.net/)、[Etherpad](https://pad.anoni.net/)、[Matrix](https://matrix.anoni.net/)、[SearXNG](https://search.anoni.net/)、[Formbricks](https://form.anoni.net/)（表單與問卷），完整清單與帳號申請見[服務](https://anoni.net/services/)
 - 用 [Tor 瀏覽器](https://www.torproject.org/download/)可以連上我們的 [.onion 網站](http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/)，網站也有 [IPFS 鏡像](https://ipfs.anoni.net/)
 
@@ -20,8 +20,8 @@
 
 | repo | 內容 |
 |---|---|
-| [www](https://github.com/anoni-net/www) | anoni.net 首頁與社群頁面的原始碼，社群介紹、參與方式、專案與服務的目錄、活動與社群動態 |
-| [docs](https://github.com/anoni-net/docs) | anoni.net/docs 的文件原始碼 |
+| [www](https://github.com/anoni-net/www) | anoni.net 首頁與社群頁面的原始碼，社群介紹、參與方式、專案與服務的目錄、活動與社群動態，以及技術文章與報告中譯 |
+| [docs](https://github.com/anoni-net/docs) | anoni.net/docs 個人隱私手冊的內容與網站原始碼 |
 | [news](https://github.com/anoni-net/news) | anoni.net/news 的文章與網站原始碼 |
 | [gears](https://github.com/anoni-net/gears) | anoni.net/gears 檔案工作台的原始碼 |
 | [privacy-mystery](https://github.com/anoni-net/privacy-mystery) | anoni.net/mystery 隱私推理遊戲的案件與網站原始碼 |
@@ -37,7 +37,7 @@
 
 ## 參與
 
-歡迎一起參與文件、新聞導讀、檔案工作台與觀測工具。從哪裡開始見[參與](https://anoni.net/join/)，寫作照[寫作風格規範](https://anoni.net/join/writing-style/)，文件站的檔名、PR 與翻譯流程見[貢獻者百科](https://anoni.net/docs/community/contributor-handbook/)，各 repo 的開發方式見它們的 README。聯絡方式與 PGP 金鑰見[聯絡頁](https://anoni.net/contact/)，也可以[訂閱電子報](https://form.anoni.net/s/cmc9ceju1000dlj017fiathzq)。
+歡迎一起參與文件、新聞導讀、檔案工作台與觀測工具。從哪裡開始見[參與](https://anoni.net/join/)，寫作照[寫作風格規範](https://anoni.net/join/writing-style/)，文件站的檔名、PR 與翻譯流程見[貢獻者百科](https://anoni.net/join/contributor-handbook/)，各 repo 的開發方式見它們的 README。聯絡方式與 PGP 金鑰見[聯絡頁](https://anoni.net/contact/)，也可以[訂閱電子報](https://form.anoni.net/s/cmc9ceju1000dlj017fiathzq)。
 
 ---
 
@@ -49,13 +49,13 @@ We are a community based in Taiwan that cares about anonymity and internet freed
 
 ### Sites and services
 
-- [Community site at anoni.net](https://anoni.net/en/): who we are, how to take part, our projects and self-hosted services, events and community updates, plus [articles](https://anoni.net/en/articles/) for technical readers, [Tor Relay Watch](https://anoni.net/en/projects/pulse/) and [OONI Coverage](https://anoni.net/en/projects/asn-coverage/)
-- [Docs at anoni.net/docs](https://anoni.net/docs/en/): for people new to anonymity and privacy, from concepts and tools to preparing for different situations, written to be followed step by step and saved to a device for offline reading
+- [Community site at anoni.net](https://anoni.net/en/): who we are, how to take part, our projects and self-hosted services, events and community updates, plus [articles](https://anoni.net/en/articles/) for technical readers, [Tor Relay Watch](https://anoni.net/en/projects/pulse/), [OONI Coverage](https://anoni.net/en/projects/asn-coverage/) and [quarterly reports](https://anoni.net/en/projects/reports/) on what they show
+- [Docs at anoni.net/docs](https://anoni.net/docs/en/): a personal privacy handbook with steps you can follow for your phone, accounts and browsing, plus guides for specific situations and emergency help. The whole site can be saved to a device for offline reading
 - [News at anoni.net/news](https://anoni.net/news/en/): briefings on international privacy, anonymity and censorship news, written from a technology and open-source angle
-- [File Workbench at anoni.net/gears](https://anoni.net/gears/en/): strip metadata, redact and encrypt files before you hand them over, and lay out leads to verify in files you receive, with files kept on your device by default
+- [File Workbench at anoni.net/gears](https://anoni.net/gears/en/): strip metadata, redact personal details, transcribe recordings and encrypt files before you hand them over, and lay out leads to verify in files you receive, with files kept on your device by default
 - [Privacy Mysteries at anoni.net/mystery](https://anoni.net/mystery/en/): each case is a request in which you find the leaks in photos, emails, files and websites, in Traditional Chinese, Simplified Chinese and English, with a no-JavaScript edition and a printable PDF
-- [Vessel at vessel.anoni.net](https://vessel.anoni.net/en/): a VPN the community runs for the people around it, so you can get online with confidence where VPNs often fail, such as at school, in hotels or abroad. No email address and no fee. It is in closed beta, with invites from community members only
-- [ESP32 Workshop at anoni.net/esp32](https://anoni.net/esp32/): privacy tools built on ESP32-S3 development boards. Pocket Detector finds Bluetooth trackers such as AirTags and SmartTags that keep following you, and can also check a hotel room for cameras and a meeting room for devices whose wireless is still on. Install the firmware from the web with Chrome or Edge on a computer, then use it from your phone. The site is in Traditional Chinese, and the firmware comes in Traditional Chinese, Simplified Chinese and English
+- [Vessel at vessel.anoni.net](https://vessel.anoni.net/en/): a VPN the community runs for the people around it, so you can get online with confidence where VPNs often fail, such as at school, in hotels or abroad. No email address and no fee. Invite codes go out in rounds for now
+- [ESP32 Workshop at anoni.net/esp32](https://anoni.net/esp32/en/): privacy tools built on ESP32-S3 development boards. Pocket Detector finds Bluetooth trackers such as AirTags and SmartTags that keep following you, and can also check a hotel room for cameras and a meeting room for devices whose wireless is still on. Install the firmware from the web with Chrome or Edge on a computer, then use it from your phone. The site and the firmware both come in Traditional Chinese, Simplified Chinese and English
 - Self-hosted services: [Send](https://send.anoni.net) (end-to-end encrypted file sharing), [CryptPad](https://cryptpad.anoni.net/), [Etherpad](https://pad.anoni.net/), [Matrix](https://matrix.anoni.net/), [SearXNG](https://search.anoni.net/), [Formbricks](https://form.anoni.net/) (forms and surveys); see [services](https://anoni.net/en/services/) for the full list and how to get an account
 - Our [.onion site](http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/) is reachable with [Tor Browser](https://www.torproject.org/download/), and the sites also have an [IPFS mirror](https://ipfs.anoni.net/)
 
@@ -63,8 +63,8 @@ We are a community based in Taiwan that cares about anonymity and internet freed
 
 | repo | What it is |
 |---|---|
-| [www](https://github.com/anoni-net/www) | Source for the anoni.net home and community pages: who we are, how to take part, projects and services, events and community updates |
-| [docs](https://github.com/anoni-net/docs) | Source for anoni.net/docs |
+| [www](https://github.com/anoni-net/www) | Source for the anoni.net home and community pages: who we are, how to take part, projects and services, events and community updates, and technical articles |
+| [docs](https://github.com/anoni-net/docs) | Content and site source for the personal privacy handbook at anoni.net/docs |
 | [news](https://github.com/anoni-net/news) | Articles and site source for anoni.net/news |
 | [gears](https://github.com/anoni-net/gears) | Source for the File Workbench at anoni.net/gears |
 | [privacy-mystery](https://github.com/anoni-net/privacy-mystery) | Cases and site source for the Privacy Mysteries at anoni.net/mystery |
@@ -80,4 +80,4 @@ We are a community based in Taiwan that cares about anonymity and internet freed
 
 ### Get involved
 
-Contributions to the docs, the news briefings, the File Workbench and the measurement tools are welcome. See [get involved](https://anoni.net/en/join/) for where to start and the [writing style](https://anoni.net/en/join/writing-style/) for how we write. File naming, pull requests and translation on the docs site are in the [contributor handbook](https://anoni.net/docs/en/community/contributor-handbook/), and each repository's README covers its own development. Contact details and our PGP key are on the [contact page](https://anoni.net/en/contact/), and you can [subscribe to our newsletter](https://form.anoni.net/s/cmc9ceju1000dlj017fiathzq).
+Contributions to the docs, the news briefings, the File Workbench and the measurement tools are welcome. See [get involved](https://anoni.net/en/join/) for where to start and the [writing style](https://anoni.net/en/join/writing-style/) for how we write. File naming, pull requests and translation on the docs site are in the [contributor handbook](https://anoni.net/en/join/contributor-handbook/), and each repository's README covers its own development. Contact details and our PGP key are on the [contact page](https://anoni.net/en/contact/), and you can [subscribe to our newsletter](https://form.anoni.net/s/cmc9ceju1000dlj017fiathzq).

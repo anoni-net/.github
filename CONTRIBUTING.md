@@ -16,7 +16,7 @@
 - **觀測工具**：[Tor 中繼節點觀測（Pulse）](https://github.com/anoni-net/pulse)與 [OONI 觀測涵蓋率（ASN Coverage）](https://github.com/anoni-net/asn-coverage)的開發方式、套件升級與部署，寫在各自的 README 與 `AGENTS.md`
 - **其他 repo**：先讀各自的 README，再開 issue 說明想改什麼
 
-文字照社群首頁的[寫作風格規範](https://anoni.net/join/writing-style/)寫，三個網站與各 repo 的說明文件共用這一份。文件站的檔名、PR 流程、翻譯，以及用 AI 協作工具時的做法，見[貢獻者百科](https://anoni.net/docs/community/contributor-handbook/)。
+文字照社群首頁的[寫作風格規範](https://anoni.net/join/writing-style/)寫，三個網站與各 repo 的說明文件共用這一份。文件站的檔名、PR 流程、翻譯，以及用 AI 協作工具時的做法，見[貢獻者百科](https://anoni.net/join/contributor-handbook/)。
 
 ## 流程
 
@@ -53,11 +53,11 @@ Contributions to the anoni.net docs, news briefings, games and tools are welcome
 - **[File Workbench](https://anoni.net/gears/en/)**: see the [README](https://github.com/anoni-net/gears/blob/main/README.md) in the gears repository, with design and testing notes in [AGENTS.md](https://github.com/anoni-net/gears/blob/main/AGENTS.md). Feature requests are also welcome through "Suggestions & feedback" in the workbench
 - **[Privacy Mysteries](https://anoni.net/mystery/en/)**: see the [README](https://github.com/anoni-net/privacy-mystery/blob/main/README.md) in the privacy-mystery repository; please keep case solutions out of issues and pull requests
 - **[Vessel](https://vessel.anoni.net/en/)**: see the [README](https://github.com/anoni-net/vessel/blob/main/README.md) in the vessel repository, with development and deployment notes for the portal and nodes in [AGENTS.md](https://github.com/anoni-net/vessel/blob/main/AGENTS.md). If you can't connect or have a suggestion, you can also use [feedback](https://vessel.anoni.net/en/feedback/) on the site
-- **[ESP32 Workshop](https://anoni.net/esp32/)**: see the [README](https://github.com/anoni-net/esp32/blob/main/README.md) in the esp32 repository, with testing, the firmware release process and the rules for handling data about passers-by's devices in [AGENTS.md](https://github.com/anoni-net/esp32/blob/main/AGENTS.md) (in Chinese). Please keep logs from real-world testing out of issues and pull requests, since they contain the addresses of other people's devices
+- **[ESP32 Workshop](https://anoni.net/esp32/en/)**: see the [README](https://github.com/anoni-net/esp32/blob/main/README.md) in the esp32 repository, with testing, the firmware release process and the rules for handling data about passers-by's devices in [AGENTS.md](https://github.com/anoni-net/esp32/blob/main/AGENTS.md) (in Chinese). Please keep logs from real-world testing out of issues and pull requests, since they contain the addresses of other people's devices
 - **Measurement tools**: development, dependency upgrades and deployment for [Tor Relay Watch (Pulse)](https://github.com/anoni-net/pulse) and [OONI Coverage (ASN Coverage)](https://github.com/anoni-net/asn-coverage) are covered in each repository's README and `AGENTS.md`
 - **Other repositories**: read the README first, then open an issue describing what you would like to change
 
-Write to the [writing style](https://anoni.net/en/join/writing-style/) on the community site, which the three sites and every repository's documentation share. File naming, the pull request process, translation and the use of AI tools on the docs site are in the [contributor handbook](https://anoni.net/docs/en/community/contributor-handbook/).
+Write to the [writing style](https://anoni.net/en/join/writing-style/) on the community site, which the three sites and every repository's documentation share. File naming, the pull request process, translation and the use of AI tools on the docs site are in the [contributor handbook](https://anoni.net/en/join/contributor-handbook/).
 
 ### Workflow
 
